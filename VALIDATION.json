@@ -1,0 +1,10 @@
+{
+  "verified_on": "2026-12-16",
+  "source_release": "V6.4.16-REFORMED-CONTEXT-EVIDENCE",
+  "source_zip_sha256": "0d8522fa7110dd4ac6e474c748fe8155027a6b22b015e505b7b4f06873c82007",
+  "unchanged_app_files": 13,
+  "regression_tests_passed": 10,
+  "javascript_syntax_checks_passed": 4,
+  "netlify_package_content_matches_original": true,
+  "browser_or_live_network_tests_rerun": false
+}

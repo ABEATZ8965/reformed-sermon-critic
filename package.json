@@ -1,0 +1,12 @@
+{
+  "name": "reformed-sermon-critic-codex-handoff",
+  "version": "6.4.16",
+  "private": true,
+  "description": "개혁신학 설교 비평 프로그램 Codex 인계 프로젝트",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --test tests/regression.test.cjs",
+    "check": "node --check app/app.js && node --check app/bible.js && node --check app/semantic-worker.js && node --check app/service-worker.js",
+    "package": "python scripts/package_netlify.py"
+  }
+}
